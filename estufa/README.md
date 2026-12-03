@@ -84,4 +84,4 @@ Valores aproximados para a montagem física, com base em lojas online brasileira
 
 ## Código-fonte
 
-O código está em [`Estufa_Automatizada.ino`](Estufa_Automatizada.ino). Para rodar no Tinkercad: abra o editor de código, mude para **Texto**, cole o conteúdo e clique em **Iniciar simulação**.
+O código está em [`estufa.ino`](estufa.ino). Para rodar no Tinkercad: abra o editor de código, mude para **Texto**, cole o conteúdo e clique em **Iniciar simulação**.
